@@ -1,0 +1,1 @@
+export default function MySolutions(){return <div>My Solutions</div>}
